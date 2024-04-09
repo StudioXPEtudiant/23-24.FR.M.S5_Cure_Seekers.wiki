@@ -1,1 +1,1 @@
-Welcome to the 23-24.FR.M.S4_Cure_Seekers wiki!
+Welcome to the Cure_Seekers wiki!
