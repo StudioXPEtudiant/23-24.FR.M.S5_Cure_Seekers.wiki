@@ -1,6 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-f5b5b9de-7fff-4428-c694-445367f1bc79"><p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:'Amatic SC',cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Template de One Pager&nbsp;</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#cc0000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">⚠ Pensez à dupliquer ce document avant d&rsquo;écrire dessus ! ⚠</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#ff9900;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Cadrage :&nbsp;</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+
 Nom du jeu | Cure Seekers (chercheur de remèdes )
 -- | --
 Genre | Angoissant
