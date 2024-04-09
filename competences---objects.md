@@ -8,7 +8,6 @@ compétences :
 
 objets à débloquer au nouveaux étages :
 -lampe pour voir plus loin 
-
 -radar 
 -marteau (pour détruire des murs)
 -pétards (pour éloigner les ennemis plus loin grâce au bruit )
