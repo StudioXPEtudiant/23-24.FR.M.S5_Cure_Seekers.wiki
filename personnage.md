@@ -1,7 +1,7 @@
 <p>description physique:</p>
 <p>plutot fin , taille moyenne</p>
 <p>points de vie: </p>
-<p>-10</p>
+<p>-3</p>
 <p>compétences:</p>
 <p>-peux se cacher a certains endroits(sous des boites)</p>
 <p>-peux s'accroupir pour échapper au regard des monstres</p>
