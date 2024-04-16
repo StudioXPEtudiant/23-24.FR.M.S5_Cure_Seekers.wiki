@@ -9,3 +9,4 @@
 ![image](https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/assets/165829383/3dbf9380-e4ac-4faa-b2a6-4a541b72910b)
 <p>certains monstres seront petit et rapides</p>
 <p>ces monstres servent a donner des moments de stresses il ne font pas spécialmement mal mais suivent le joueur tres rapidement ils ne peuvent pas alerter les autres monstres </p>
+![image](https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/assets/165829383/2e9e1df0-9580-4285-a708-cad685407667)
