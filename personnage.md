@@ -11,7 +11,7 @@
 <p>  </p>
 <p>artefacts:</p>
 <p>-lampes (pour éclairer les monstres)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/lampe>page dedié</a></p>
-<p>radar (pour détecter les ennemis)</p>
+<p>radar (pour détecter les ennemis)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/radar>page dedie</a></p>
 <p>-marteau (pour détruire des murs)</p>
 <p>-pétards (pour éloigner les ennemis plus loin grâce au bruit )</p>
 <p>-une flash (pour immobiliser les ennemis)</p>
