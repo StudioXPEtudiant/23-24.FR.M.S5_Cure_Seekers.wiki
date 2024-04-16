@@ -8,7 +8,7 @@
 <p>-peux enjamber certains obstacles </p>
 <p>-peux tenir des object dans sa mains </p>
 <p>-peux esquiver </p>
-<p></p>
+<p>  </p>
 <p>artefacts:</p>
 <p>-lampes (pour éclairer les monstres)</p>
 <p>radar (pour détecter les ennemis)</p>
