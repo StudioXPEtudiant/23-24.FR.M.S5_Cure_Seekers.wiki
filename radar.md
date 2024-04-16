@@ -1,0 +1,2 @@
+<p>le radars sert a détecter les ennemis</p>
+<p> il ouvre une petite fenetre en haut a gauche de l'écran qui affiche sur une mini maps les positions d'ennemis sans en indiquer le type il peux aussi servir a montre certain coffres qui possedent des artefacts pour avancer dans les etages (comme le radar lui meme)</p>
