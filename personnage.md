@@ -3,12 +3,12 @@
 <p>points de vie: </p>
 <p>-10</p>
 <p>compétences:</p>
-<p>-peux se cacher a certains endroits</p>
+<p>-peux se cacher a certains endroits(sous des boites)</p>
 <p>-peux s'accroupir pour échapper au regard des monstres</p>
 <p>-peux enjamber certains obstacles </p>
-<p>-peux tenir des object dans sa mains</p>
-<p>-peux esquiver</p>
-</p>
+<p>-peux tenir des object dans sa mains </p>
+<p>-peux esquiver </p>
+<p></p>
 <p>artefacts:</p>
 <p>-lampes (pour éclairer les monstres)</p>
 <p>radar (pour détecter les ennemis)</p>
