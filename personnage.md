@@ -10,7 +10,7 @@
 <p>-peux esquiver </p>
 <p>  </p>
 <p>artefacts:</p>
-<p>-lampes (pour éclairer les monstres)</p>
+<p>-lampes (pour éclairer les monstres) https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/lampe</p>
 <p>radar (pour détecter les ennemis)</p>
 <p>-marteau (pour détruire des murs)</p>
 <p>-pétards (pour éloigner les ennemis plus loin grâce au bruit )</p>
