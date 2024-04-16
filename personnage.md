@@ -1,4 +1,4 @@
-description physique:
+<p>description physique:</p>
 plutot fin , taille moyenne
 points de vie: 
 -10
