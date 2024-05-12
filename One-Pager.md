@@ -12,27 +12,7 @@ Character :
 
 pas de saut, &nbsp; se cacher (dépend des étages), coffres (style zelda) ,boites a déplacer pour contrer le déplacement des ennemis, différents types de monstres a chaques étages (ou presque)&nbsp;
 
-
-description du joueur:&nbsp;
-
-
--barre de vie (3 coups avant mort, diffère selon l&rsquo;<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/monstres>ennemi</a>)
-
--peut tenir des objets dans ces mains
-
--taille moyenne
-
--plutôt fin
-
--esquive
-
--accroupissement
-
--saut au dessus d&rsquo;obstacle
-
--déplacement d'objets
-
-
+<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/joueur>joueur</a>
 objets à débloquer au nouveaux étages :
 
 
