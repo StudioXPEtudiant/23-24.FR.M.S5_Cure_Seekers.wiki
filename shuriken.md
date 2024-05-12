@@ -1,0 +1,2 @@
+<p>le shuriken permet de déclancher des pieges (comme des cordes qui retiennent une cage) mais ils ne font pas degats </p>
+<p>on en a pas un nombre illimité donc il faut faire attention au piege que l'on declanche </p>
