@@ -50,7 +50,7 @@ objets à débloquer au nouveaux étages :
 
 <a href= https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/glue>-glue</a>(pour ralentir les ennemis trop rapides)
 
--fioles de heal
+<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/fiole-de-heal>-fioles de heal</a>
 
 Caméra&nbsp;
 
