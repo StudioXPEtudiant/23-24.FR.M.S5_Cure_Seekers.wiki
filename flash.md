@@ -1,0 +1,1 @@
+<p>la flash crée un écran blanc pendant un tres court instant et aveugle les ennemis<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/monstres>ennemi</a></p>
