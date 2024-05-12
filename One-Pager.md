@@ -13,6 +13,7 @@ Character :
 pas de saut, &nbsp; se cacher (dépend des étages), coffres (style zelda) ,boites a déplacer pour contrer le déplacement des ennemis, différents types de monstres a chaques étages (ou presque)&nbsp;
 
 <a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/joueur>joueur</a>
+
 objets à débloquer au nouveaux étages :
 
 
