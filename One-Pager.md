@@ -12,23 +12,19 @@ Character :
 
 pas de saut, &nbsp; se cacher (dépend des étages), coffres (style zelda) ,boites a déplacer pour contrer le déplacement des ennemis, différents types de monstres a chaques étages (ou presque)&nbsp;
 
-</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#0c343d;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 
 description du joueur:&nbsp;
 
-</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#0c343d;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 
 -barre de vie (3 coups avant mort, diffère selon l&rsquo;<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/monstres>ennemi</a>)
 
-</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#0c343d;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 
 -peut tenir des objets dans ces mains
 
-</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#0c343d;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
+
 
 -taille moyenne
 
-</span></p><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Comfortaa,cursive;color:#0c343d;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">
 
 -plutôt fin
 
