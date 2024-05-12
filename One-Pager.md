@@ -46,7 +46,7 @@ objets à débloquer au nouveaux étages :
 
 -une <a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/flash>flash</a> (pour immobiliser les ennemis)
 
--shuriken(pour activer des pièges)
+<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/shuriken>-shuriken</a>(pour activer des pièges)
 
 <a href= https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/glue>-glue</a>(pour ralentir les ennemis trop rapides)
 
