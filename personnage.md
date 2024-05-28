@@ -14,7 +14,7 @@
 <p>-radar (pour détecter les ennemis)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/radar>page dedié</a></p>
 <p>-marteau (pour détruire des murs)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/marteau> page dedié </a></p>
 <p>-pétards (pour éloigner les ennemis plus loin grâce au bruit )<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/pétards> page dedié </a></p>
-<p>-une flash (pour immobiliser les ennemis)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/marteau> page dedié </a></p>
-<p>-shuriken(pour activer des pièges)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/marteau> page dedié </a></p>
-<p>-glue(pour ralentir les ennemis trop rapides)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/marteau> page dedié </a></p>
-<p>-fioles de heal (pour récupérer des coeurs)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/marteau> page dedié </a></p>
+<p>-une flash (pour immobiliser les ennemis)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/flash> page dedié </a></p>
+<p>-shuriken(pour activer des pièges)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/shuriken> page dedié </a></p>
+<p>-glue(pour ralentir les ennemis trop rapides)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/glue> page dedié </a></p>
+<p>-fioles de heal (pour récupérer des coeurs)<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/fioles_de_heal> page dedié </a></p>
