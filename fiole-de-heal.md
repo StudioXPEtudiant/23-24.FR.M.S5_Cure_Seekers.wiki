@@ -1,2 +1,2 @@
-<p>les fioles de heal régénère 1/3 de la vie du joueur </p>
+<p>les fioles de heal régénère 1/3 de la vie du <a href= https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/joueur>joueur</a> </p>
 <p>on les obtiens dans des coffres ou en tuant certains monstres precis</p>
