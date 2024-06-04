@@ -25,7 +25,7 @@ objets à débloquer au nouveaux étages :
 
 <a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/pétards>-pétards</a> (pour éloigner les ennemis plus loin grâce au bruit )
 
-<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/flash>flash</a> (pour immobiliser les ennemis)
+<a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/flash>-flash</a> (pour immobiliser les ennemis)
 
 <a href=https://github.com/StudioXPEtudiant/23-24.FR.M.S5_Cure_Seekers/wiki/shuriken>-shuriken</a>(pour activer des pièges)
 
